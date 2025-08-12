@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Live Digital Clock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="clock-wrapper">
+    <div class="clock" role="timer" aria-live="polite">
+      <div id="time">00:00:00</div>
+      <div id="ampm">AM</div>
+    </div>
+
+    <div class="controls">
+      <label>
+        <input type="checkbox" id="toggle24"/>
+        24-hour
+      </label>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
